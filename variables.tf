@@ -4,12 +4,6 @@ variable "region" {
   default     = "eu-frankfurt-1"
 }
 
-variable "config_file_profile" {
-  description = "OCI CLI config file profile to use for authentication."
-  type        = string
-  default     = "DEFAULT"
-}
-
 variable "compartment_ocid" {
   description = "OCID of the compartment where all resources will be created."
   type        = string
