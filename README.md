@@ -2,7 +2,7 @@
 
 On-premises environments often rely on ISO images to create virtual machines. Cloud providers take a different approach, typically relying on prebuilt images. But what if the image you need is not available?
 
-One option is to provision **VirtualBox** on Oracle Cloud Infrastructure (OCI). This repository provides a Terraform template to deploy an instance running **Oracle Linux 9** with a GNOME desktop, TigerVNC server, and Oracle VirtualBox, making it ready to import and run virtual machines from ISO images.
+One option is to provision [VirtualBox](https://www.virtualbox.org/) on Oracle Cloud Infrastructure (OCI). VirtualBox is a community effort backed by Oracle. This repository provides a Terraform template to deploy an instance running **Oracle Linux 9** with a GNOME desktop, TigerVNC server, and Oracle VirtualBox, making it ready to import and run virtual machines from ISO images. 
 
 ---
 
@@ -10,7 +10,7 @@ One option is to provision **VirtualBox** on Oracle Cloud Infrastructure (OCI). 
 
 ### 1. Clone the Repository
 
-The easiest way to do this is using **Oracle Cloud Shell**, which has Terraform installed by default.
+The easiest way to do this is using **Oracle Cloud Shell**, which has Terraform installed by default. 
 
 ```bash
 git clone https://github.com/codebypatrickleung/OracleVirtualBox.git
