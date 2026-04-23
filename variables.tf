@@ -34,21 +34,9 @@ variable "instance_ad_number" {
 }
 
 variable "shape" {
-  description = "Compute shape for the instance. Use a flex shape (e.g. VM.Standard.E4.Flex) for configurable OCPUs/memory."
+  description = "Compute shape for the instance. Use a Bare Metal shape (e.g. BM.Optimized3.36)"
   type        = string
-  default     = "VM.Standard.E5.Flex"
-}
-
-variable "ocpus" {
-  description = "Number of OCPUs to allocate. Ignored for fixed shapes."
-  type        = number
-  default     = 2
-}
-
-variable "memory_in_gbs" {
-  description = "Amount of memory in GBs to allocate. Ignored for fixed shapes."
-  type        = number
-  default     = 16
+  default     = "BM.Optimized3.36"
 }
 
 variable "os_version" {
@@ -110,7 +98,7 @@ variable "vnc_resolution" {
 }
 
 variable "virtualbox_version" {
-  description = "VirtualBox major.minor version to install (e.g. '7.1')."
+  description = "VirtualBox major.minor version to install (e.g. '7.2')."
   type        = string
-  default     = "7.1"
+  default     = "7.2"
 }

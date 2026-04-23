@@ -54,7 +54,7 @@ terraform apply
 terraform output ssh_command
 
 # Connect
-ssh opc@<public-ip>
+ssh -i <private-ssh-key> opc@<public-ip>
 ```
 
 > **Note:** Initial setup can take **10–30 minutes** on first boot.

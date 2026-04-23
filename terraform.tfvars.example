@@ -16,21 +16,13 @@ vnc_password = "change-me"
 # ── Optional (shown with defaults) ───────────────────────────────────────────
 
 region              = "eu-frankfurt-1"
-config_file_profile = "DEFAULT"
-
 display_name       = "vbox"
 instance_ad_number = 1
 
-# Flex shape – adjust OCPUs and memory based on the workload inside VirtualBox.
-shape         = "VM.Standard.E5.Flex"
-ocpus         = 8
-memory_in_gbs = 64
+# Nested Virtualisation is not possible, so a Bare Metal instance is required.
+shape        = "BM.Optimized3.36" 
 
-# Oracle Linux major version. The latest image for this version will be
-# resolved automatically at plan time.
-os_version = "9"
-
-boot_volume_size_in_gbs = 100
+boot_volume_size_in_gbs = 500
 
 # Restrict ingress CIDRs to your own IP for production deployments.
 ssh_ingress_cidr = "0.0.0.0/0"
